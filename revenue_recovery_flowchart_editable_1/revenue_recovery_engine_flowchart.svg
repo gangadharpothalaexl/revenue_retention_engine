@@ -1,0 +1,191 @@
+<svg viewBox="0 0 2100 3376" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
+<rect x="0" y="0" width="2100" height="3376" fill="#f7f8fb"/>
+<defs><marker id="arrowhead" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,3 L0,6 Z" fill="#4a4f57"/></marker></defs>
+<text x="1050.0" y="40" font-size="30" font-weight="800" fill="#1c2330" text-anchor="middle">Revenue Recovery Engine — End-to-End Closed-Loop Flow</text>
+<ellipse cx="1050.0" cy="99.0" rx="110.0" ry="29.0" fill="#2f9e6e" stroke="#1d6b49" stroke-width="2"/>
+<text x="1050.0" y="99.0" font-size="18" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">START</text>
+<rect x="840.0" y="198.0" width="420.0" height="64.0" rx="12" fill="#4c7ff0" stroke="#2f5ec4" stroke-width="2"/>
+<text x="1050.0" y="230.0" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Customer enters Dealer Database</text>
+<rect x="810.0" y="332.0" width="480.0" height="87.0" rx="12" fill="#4c7ff0" stroke="#2f5ec4" stroke-width="2"/>
+<text x="1050.0" y="354.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Build Customer 360 Profile</text>
+<text x="1050.0" y="375.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">(DMS + CRM + Repair Orders + Warranty + Campaign +</text>
+<text x="1050.0" y="396.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Complaint + CSI/NPS)</text>
+<rect x="830.0" y="489.0" width="440.0" height="87.0" rx="12" fill="#4c7ff0" stroke="#2f5ec4" stroke-width="2"/>
+<text x="1050.0" y="511.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Validate Customer Information</text>
+<text x="1050.0" y="532.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">(Owner, VIN, Contactability, Consent, Service</text>
+<text x="1050.0" y="553.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">History, Warranty Status)</text>
+<polygon points="1050.0,660.5 1180.0,705.5 1050.0,750.5 920.0,705.5" fill="#f4b942" stroke="#c98f1e" stroke-width="2"/>
+<text x="1050.0" y="705.5" font-size="15" font-weight="600" fill="#3a2b06" text-anchor="middle" dominant-baseline="middle">Valid Data?</text>
+<rect x="176.0" y="646.0" width="380.0" height="119.0" rx="12" fill="#e8604c" stroke="#b8412f" stroke-width="2"/>
+<text x="366.0" y="667.5" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Correct / Clean / Reclassify Data</text>
+<text x="366.0" y="686.5" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">(Duplicate Profile, Ownership</text>
+<text x="366.0" y="705.5" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Change,</text>
+<text x="366.0" y="724.5" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Missing Contact, Invalid VIN,</text>
+<text x="366.0" y="743.5" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Missing Service History)</text>
+<rect x="226.0" y="835.0" width="280.0" height="64.0" rx="12" fill="#e8604c" stroke="#b8412f" stroke-width="2"/>
+<text x="366.0" y="867.0" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Reprocess Customer 360</text>
+<rect x="670.0" y="969.0" width="760.0" height="129.0" rx="12" fill="#7c5cf0" stroke="#5637b8" stroke-width="2"/>
+<text x="1050.0" y="991.5" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Assign Segment:</text>
+<text x="1050.0" y="1012.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Warranty / Free Service   •   First Paid Service Due</text>
+<text x="1050.0" y="1033.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Healthy Regular Service   •   Medium-Risk Monitoring</text>
+<text x="1050.0" y="1054.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Lapsed / Dormant   •   Quality Issue / Complaint Risk</text>
+<text x="1050.0" y="1075.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Ownership / Data Validation</text>
+<rect x="790.0" y="1168.0" width="520.0" height="66.0" rx="12" fill="#4c7ff0" stroke="#2f5ec4" stroke-width="2"/>
+<text x="1050.0" y="1190.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Predictive Scoring Models or Propensity Models</text>
+<text x="1050.0" y="1211.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">(Churn Score + Revenue at Risk + Recoverable Revenue)</text>
+<rect x="790.0" y="1304.0" width="520.0" height="87.0" rx="12" fill="#4c7ff0" stroke="#2f5ec4" stroke-width="2"/>
+<text x="1050.0" y="1326.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Root Cause / Driver Analysis</text>
+<text x="1050.0" y="1347.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">(Why is the customer at risk? Why is revenue leaking?</text>
+<text x="1050.0" y="1368.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Customer behavior or dealer process?)</text>
+<rect x="840.0" y="1461.0" width="420.0" height="64.0" rx="12" fill="#4c7ff0" stroke="#2f5ec4" stroke-width="2"/>
+<text x="1050.0" y="1493.0" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Select Best Treatment Journey</text>
+<rect x="125.0" y="1595.0" width="330.0" height="64.0" rx="12" fill="#2ea3b8" stroke="#1d7688" stroke-width="2"/>
+<text x="290.0" y="1627.0" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">First Paid Service</text>
+<rect x="505.0" y="1595.0" width="330.0" height="64.0" rx="12" fill="#2ea3b8" stroke="#1d7688" stroke-width="2"/>
+<text x="670.0" y="1627.0" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Quality Issue Recovery</text>
+<rect x="885.0" y="1595.0" width="330.0" height="64.0" rx="12" fill="#2ea3b8" stroke="#1d7688" stroke-width="2"/>
+<text x="1050.0" y="1627.0" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Healthy / Medium Risk</text>
+<rect x="1265.0" y="1595.0" width="330.0" height="64.0" rx="12" fill="#2ea3b8" stroke="#1d7688" stroke-width="2"/>
+<text x="1430.0" y="1627.0" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Lapsed / Dormant</text>
+<rect x="1645.0" y="1595.0" width="330.0" height="64.0" rx="12" fill="#2ea3b8" stroke="#1d7688" stroke-width="2"/>
+<text x="1810.0" y="1617.0" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Ownership / Data</text>
+<text x="1810.0" y="1637.0" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Validation</text>
+<rect x="125.0" y="1739.0" width="330.0" height="64.0" rx="12" fill="#2ea3b8" stroke="#1d7688" stroke-width="2"/>
+<text x="290.0" y="1771.0" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Package Campaign 3Y / 5Y</text>
+<rect x="505.0" y="1739.0" width="330.0" height="64.0" rx="12" fill="#2ea3b8" stroke="#1d7688" stroke-width="2"/>
+<text x="670.0" y="1761.0" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Goodwill + Service Manager</text>
+<text x="670.0" y="1781.0" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Callback</text>
+<rect x="885.0" y="1739.0" width="330.0" height="64.0" rx="12" fill="#2ea3b8" stroke="#1d7688" stroke-width="2"/>
+<text x="1050.0" y="1761.0" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Loyalty / Preventive</text>
+<text x="1050.0" y="1781.0" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Engagement</text>
+<rect x="1265.0" y="1739.0" width="330.0" height="64.0" rx="12" fill="#2ea3b8" stroke="#1d7688" stroke-width="2"/>
+<text x="1430.0" y="1771.0" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Win-back Campaign Offer</text>
+<rect x="1645.0" y="1729.0" width="330.0" height="84.0" rx="12" fill="#2ea3b8" stroke="#1d7688" stroke-width="2"/>
+<text x="1810.0" y="1751.0" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Data Cleanup + Validation</text>
+<text x="1810.0" y="1771.0" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">+</text>
+<text x="1810.0" y="1791.0" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Campaign Suppression</text>
+<polygon points="1050.0,1883.0 1220.0,1928.0 1050.0,1973.0 880.0,1928.0" fill="#f4b942" stroke="#c98f1e" stroke-width="2"/>
+<text x="1050.0" y="1928.0" font-size="15" font-weight="600" fill="#3a2b06" text-anchor="middle" dominant-baseline="middle">Manager Approval Needed?</text>
+<rect x="434.0" y="2043.0" width="320.0" height="87.0" rx="12" fill="#4c7ff0" stroke="#2f5ec4" stroke-width="2"/>
+<text x="594.0" y="2065.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Approval Workflow</text>
+<text x="594.0" y="2086.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">(Approve / Hold / Reject /</text>
+<text x="594.0" y="2107.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Escalate)</text>
+<rect x="1346.0" y="2043.0" width="320.0" height="87.0" rx="12" fill="#4c7ff0" stroke="#2f5ec4" stroke-width="2"/>
+<text x="1506.0" y="2065.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Auto Execute</text>
+<text x="1506.0" y="2086.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">(Low-cost reminder, normal</text>
+<text x="1506.0" y="2107.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">engagement, service reminder)</text>
+<rect x="180.0" y="2200.0" width="600.0" height="87.0" rx="12" fill="#4c7ff0" stroke="#2f5ec4" stroke-width="2"/>
+<text x="480.0" y="2222.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Campaign Channel Selection</text>
+<text x="480.0" y="2243.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">(using past campaigne data get the best reachable channel of</text>
+<text x="480.0" y="2264.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">customer)</text>
+<rect x="1130.0" y="2200.0" width="600.0" height="87.0" rx="12" fill="#4c7ff0" stroke="#2f5ec4" stroke-width="2"/>
+<text x="1430.0" y="2222.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Execute Outreach / Action</text>
+<text x="1430.0" y="2243.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">(SMS / Email / Call / WhatsApp / Advisor Task / DMS Booking /</text>
+<text x="1430.0" y="2264.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">CRM Case)</text>
+<polygon points="1050.0,2357.0 1210.0,2402.0 1050.0,2447.0 890.0,2402.0" fill="#f4b942" stroke="#c98f1e" stroke-width="2"/>
+<text x="1050.0" y="2391.5" font-size="15" font-weight="600" fill="#3a2b06" text-anchor="middle" dominant-baseline="middle">Customer Books</text>
+<text x="1050.0" y="2412.5" font-size="15" font-weight="600" fill="#3a2b06" text-anchor="middle" dominant-baseline="middle">Service?</text>
+<rect x="424.0" y="2517.0" width="340.0" height="87.0" rx="12" fill="#37b06b" stroke="#237a49" stroke-width="2"/>
+<text x="594.0" y="2539.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Revenue Recovered</text>
+<text x="594.0" y="2560.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Service Completed</text>
+<text x="594.0" y="2581.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Customer Retained</text>
+<rect x="1326.0" y="2517.0" width="360.0" height="87.0" rx="12" fill="#e8604c" stroke="#b8412f" stroke-width="2"/>
+<text x="1506.0" y="2539.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Retry Strategy</text>
+<text x="1506.0" y="2560.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">(Change Offer / Channel / Timing /</text>
+<text x="1506.0" y="2581.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Advisor Follow-up / Manager Call)</text>
+<rect x="404.0" y="2674.0" width="380.0" height="150.0" rx="12" fill="#2ea3b8" stroke="#1d7688" stroke-width="2"/>
+<text x="594.0" y="2696.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Dealer Corrective Action</text>
+<text x="594.0" y="2717.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">(Inspection Checklist, Repair</text>
+<text x="594.0" y="2738.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Validation,</text>
+<text x="594.0" y="2759.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Advisor Training, Repeat Repair</text>
+<text x="594.0" y="2780.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Escalation,</text>
+<text x="594.0" y="2801.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Delivery Communication Fix)</text>
+<rect x="880.0" y="2716.0" width="340.0" height="66.0" rx="12" fill="#4c7ff0" stroke="#2f5ec4" stroke-width="2"/>
+<text x="1050.0" y="2738.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Continue Customer-Level</text>
+<text x="1050.0" y="2759.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Monitoring</text>
+<rect x="740.0" y="2894.0" width="620.0" height="87.0" rx="12" fill="#4c7ff0" stroke="#2f5ec4" stroke-width="2"/>
+<text x="1050.0" y="2916.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Measure Outcomes</text>
+<text x="1050.0" y="2937.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">(ROI, Revenue Recovery, Retention Lift, CSI/NPS Improvement,</text>
+<text x="1050.0" y="2958.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Churn Reduction, Repeat Repair Reduction, Complaint Resolution)</text>
+<rect x="740.0" y="3051.0" width="620.0" height="87.0" rx="12" fill="#7c5cf0" stroke="#5637b8" stroke-width="2"/>
+<text x="1050.0" y="3073.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">AI Learns and Updates Model</text>
+<text x="1050.0" y="3094.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">(Segmentation Rules, Risk Thresholds, NBA Logic,</text>
+<text x="1050.0" y="3115.5" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Offer Strategy, Channel Timing, Dealer Root Cause Rules)</text>
+<ellipse cx="1050.0" cy="3237.0" rx="210.0" ry="29.0" fill="#2f9e6e" stroke="#1d6b49" stroke-width="2"/>
+<text x="1050.0" y="3237.0" font-size="18" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">END / CONTINUOUS LEARNING LOOP</text>
+<line x1="1050.0" y1="128.0" x2="1050.0" y2="198.0" stroke="#4a4f57" stroke-width="2.2" marker-end="url(#arrowhead)"/>
+<line x1="1050.0" y1="262.0" x2="1050.0" y2="332.0" stroke="#4a4f57" stroke-width="2.2" marker-end="url(#arrowhead)"/>
+<line x1="1050.0" y1="419.0" x2="1050.0" y2="489.0" stroke="#4a4f57" stroke-width="2.2" marker-end="url(#arrowhead)"/>
+<line x1="1050.0" y1="576.0" x2="1050.0" y2="660.5" stroke="#4a4f57" stroke-width="2.2" marker-end="url(#arrowhead)"/>
+<line x1="920.0" y1="705.5" x2="556.0" y2="705.5" stroke="#b8412f" stroke-width="2.2" marker-end="url(#arrowhead)"/>
+<rect x="724.6" y="676.5" width="26.8" height="22" fill="#ffffff" opacity="0.95" rx="4"/>
+<text x="738.0" y="690.5" font-size="13.5" font-weight="700" fill="#b8412f" text-anchor="middle" dominant-baseline="middle">No</text>
+<line x1="366.0" y1="765.0" x2="366.0" y2="835.0" stroke="#b8412f" stroke-width="2.2" marker-end="url(#arrowhead)"/>
+<path d="M 226.0 867.0 C 70.0 867.0, 70.0 375.5, 810.0 375.5" fill="none" stroke="#b8412f" stroke-width="2.2" stroke-dasharray="7,6" marker-end="url(#arrowhead)"/>
+<rect x="12.2" y="608.2" width="115.6" height="22" fill="#ffffff" opacity="0.95" rx="4"/>
+<text x="70.0" y="622.2" font-size="13.5" font-weight="700" fill="#b8412f" text-anchor="middle" dominant-baseline="middle">reprocess loop</text>
+<line x1="1050.0" y1="750.5" x2="1050.0" y2="969.0" stroke="#4a4f57" stroke-width="2.2" marker-end="url(#arrowhead)"/>
+<rect x="1077.9" y="846.8" width="34.2" height="22" fill="#ffffff" opacity="0.95" rx="4"/>
+<text x="1095.0" y="860.8" font-size="13.5" font-weight="700" fill="#4a4f57" text-anchor="middle" dominant-baseline="middle">Yes</text>
+<line x1="1050.0" y1="1098.0" x2="1050.0" y2="1168.0" stroke="#4a4f57" stroke-width="2.2" marker-end="url(#arrowhead)"/>
+<line x1="1050.0" y1="1234.0" x2="1050.0" y2="1304.0" stroke="#4a4f57" stroke-width="2.2" marker-end="url(#arrowhead)"/>
+<line x1="1050.0" y1="1391.0" x2="1050.0" y2="1461.0" stroke="#4a4f57" stroke-width="2.2" marker-end="url(#arrowhead)"/>
+<path d="M 958.0 1525.0 C 958.0 1560.0, 290.0 1560.0, 290.0 1595.0" fill="none" stroke="#4a4f57" stroke-width="2.2" marker-end="url(#arrowhead)"/>
+<path d="M 1004.0 1525.0 C 1004.0 1560.0, 670.0 1560.0, 670.0 1595.0" fill="none" stroke="#4a4f57" stroke-width="2.2" marker-end="url(#arrowhead)"/>
+<line x1="1050.0" y1="1525.0" x2="1050.0" y2="1595.0" stroke="#4a4f57" stroke-width="2.2" marker-end="url(#arrowhead)"/>
+<path d="M 1096.0 1525.0 C 1096.0 1560.0, 1430.0 1560.0, 1430.0 1595.0" fill="none" stroke="#4a4f57" stroke-width="2.2" marker-end="url(#arrowhead)"/>
+<path d="M 1142.0 1525.0 C 1142.0 1560.0, 1810.0 1560.0, 1810.0 1595.0" fill="none" stroke="#4a4f57" stroke-width="2.2" marker-end="url(#arrowhead)"/>
+<line x1="290.0" y1="1659.0" x2="290.0" y2="1739.0" stroke="#4a4f57" stroke-width="2.2" marker-end="url(#arrowhead)"/>
+<line x1="670.0" y1="1659.0" x2="670.0" y2="1739.0" stroke="#4a4f57" stroke-width="2.2" marker-end="url(#arrowhead)"/>
+<line x1="1050.0" y1="1659.0" x2="1050.0" y2="1739.0" stroke="#4a4f57" stroke-width="2.2" marker-end="url(#arrowhead)"/>
+<line x1="1430.0" y1="1659.0" x2="1430.0" y2="1739.0" stroke="#4a4f57" stroke-width="2.2" marker-end="url(#arrowhead)"/>
+<line x1="1810.0" y1="1659.0" x2="1810.0" y2="1729.0" stroke="#4a4f57" stroke-width="2.2" marker-end="url(#arrowhead)"/>
+<path d="M 290.0 1803.0 C 290.0 1843.0, 958.0 1843.0, 958.0 1883.0" fill="none" stroke="#4a4f57" stroke-width="2.2" marker-end="url(#arrowhead)"/>
+<path d="M 670.0 1803.0 C 670.0 1843.0, 1004.0 1843.0, 1004.0 1883.0" fill="none" stroke="#4a4f57" stroke-width="2.2" marker-end="url(#arrowhead)"/>
+<line x1="1050.0" y1="1803.0" x2="1050.0" y2="1883.0" stroke="#4a4f57" stroke-width="2.2" marker-end="url(#arrowhead)"/>
+<path d="M 1430.0 1803.0 C 1430.0 1843.0, 1096.0 1843.0, 1096.0 1883.0" fill="none" stroke="#4a4f57" stroke-width="2.2" marker-end="url(#arrowhead)"/>
+<path d="M 1810.0 1813.0 C 1810.0 1848.0, 1142.0 1848.0, 1142.0 1883.0" fill="none" stroke="#4a4f57" stroke-width="2.2" marker-end="url(#arrowhead)"/>
+<path d="M 1027.0 1973.0 C 1027.0 2008.0, 594.0 2008.0, 594.0 2043.0" fill="none" stroke="#4a4f57" stroke-width="2.2" marker-end="url(#arrowhead)"/>
+<rect x="793.4" y="1995.0" width="34.2" height="22" fill="#ffffff" opacity="0.95" rx="4"/>
+<text x="810.5" y="2009.0" font-size="13.5" font-weight="700" fill="#4a4f57" text-anchor="middle" dominant-baseline="middle">Yes</text>
+<path d="M 1073.0 1973.0 C 1073.0 2008.0, 1506.0 2008.0, 1506.0 2043.0" fill="none" stroke="#4a4f57" stroke-width="2.2" marker-end="url(#arrowhead)"/>
+<rect x="1276.1" y="1995.0" width="26.8" height="22" fill="#ffffff" opacity="0.95" rx="4"/>
+<text x="1289.5" y="2009.0" font-size="13.5" font-weight="700" fill="#4a4f57" text-anchor="middle" dominant-baseline="middle">No</text>
+<path d="M 594.0 2130.0 C 594.0 2165.0, 1407.0 2165.0, 1407.0 2200.0" fill="none" stroke="#4a4f57" stroke-width="2.2" marker-end="url(#arrowhead)"/>
+<path d="M 1506.0 2130.0 C 1506.0 2165.0, 1453.0 2165.0, 1453.0 2200.0" fill="none" stroke="#4a4f57" stroke-width="2.2" marker-end="url(#arrowhead)"/>
+<line x1="780.0" y1="2243.5" x2="1130.0" y2="2243.5" stroke="#4a4f57" stroke-width="2.2" marker-end="url(#arrowhead)"/>
+<path d="M 1430.0 2287.0 C 1430.0 2322.0, 1050.0 2322.0, 1050.0 2357.0" fill="none" stroke="#4a4f57" stroke-width="2.2" marker-end="url(#arrowhead)"/>
+<path d="M 1027.0 2447.0 C 1027.0 2482.0, 594.0 2482.0, 594.0 2517.0" fill="none" stroke="#237a49" stroke-width="2.2" marker-end="url(#arrowhead)"/>
+<rect x="793.4" y="2469.0" width="34.2" height="22" fill="#ffffff" opacity="0.95" rx="4"/>
+<text x="810.5" y="2483.0" font-size="13.5" font-weight="700" fill="#237a49" text-anchor="middle" dominant-baseline="middle">Yes</text>
+<path d="M 1073.0 2447.0 C 1073.0 2482.0, 1506.0 2482.0, 1506.0 2517.0" fill="none" stroke="#b8412f" stroke-width="2.2" marker-end="url(#arrowhead)"/>
+<rect x="1276.1" y="2469.0" width="26.8" height="22" fill="#ffffff" opacity="0.95" rx="4"/>
+<text x="1289.5" y="2483.0" font-size="13.5" font-weight="700" fill="#b8412f" text-anchor="middle" dominant-baseline="middle">No</text>
+<path d="M 571.0 2604.0 C 571.0 2639.0, 594.0 2639.0, 594.0 2674.0" fill="none" stroke="#237a49" stroke-width="2.2" marker-end="url(#arrowhead)"/>
+<path d="M 617.0 2604.0 C 617.0 2660.0, 1027.0 2660.0, 1027.0 2716.0" fill="none" stroke="#237a49" stroke-width="2.2" marker-end="url(#arrowhead)"/>
+<path d="M 1506.0 2604.0 C 1506.0 2660.0, 1073.0 2660.0, 1073.0 2716.0" fill="none" stroke="#b8412f" stroke-width="2.2" stroke-dasharray="7,6" marker-end="url(#arrowhead)"/>
+<path d="M 1686.0 2560.5 C 2030.0 2560.5, 2030.0 1201.0, 1310.0 1201.0" fill="none" stroke="#b8412f" stroke-width="2.2" stroke-dasharray="7,6" marker-end="url(#arrowhead)"/>
+<rect x="1957.4" y="1867.8" width="145.2" height="22" fill="#ffffff" opacity="0.95" rx="4"/>
+<text x="2030.0" y="1881.8" font-size="13.5" font-weight="700" fill="#b8412f" text-anchor="middle" dominant-baseline="middle">retry → root cause</text>
+<path d="M 594.0 2824.0 C 594.0 2859.0, 1027.0 2859.0, 1027.0 2894.0" fill="none" stroke="#4a4f57" stroke-width="2.2" marker-end="url(#arrowhead)"/>
+<path d="M 1050.0 2782.0 C 1050.0 2838.0, 1073.0 2838.0, 1073.0 2894.0" fill="none" stroke="#4a4f57" stroke-width="2.2" marker-end="url(#arrowhead)"/>
+<line x1="1050.0" y1="2981.0" x2="1050.0" y2="3051.0" stroke="#4a4f57" stroke-width="2.2" marker-end="url(#arrowhead)"/>
+<path d="M 740.0 3094.5 C 140.0 3094.5, 140.0 1201.0, 790.0 1201.0" fill="none" stroke="#5637b8" stroke-width="2.2" stroke-dasharray="7,6" marker-end="url(#arrowhead)"/>
+<rect x="45.2" y="2134.8" width="189.6" height="22" fill="#ffffff" opacity="0.95" rx="4"/>
+<text x="140.0" y="2148.8" font-size="13.5" font-weight="700" fill="#5637b8" text-anchor="middle" dominant-baseline="middle">continuous learning loop</text>
+<line x1="1050.0" y1="3138.0" x2="1050.0" y2="3208.0" stroke="#4a4f57" stroke-width="2.2" marker-end="url(#arrowhead)"/>
+<rect x="60" y="3322.0" width="26" height="26" rx="5" fill="#2f9e6e" stroke="#1d6b49" stroke-width="1.5"/>
+<text x="94" y="3336.0" font-size="14" fill="#2a2f37" dominant-baseline="middle">Start / End</text>
+<rect x="222" y="3322.0" width="26" height="26" rx="5" fill="#4c7ff0" stroke="#2f5ec4" stroke-width="1.5"/>
+<text x="256" y="3336.0" font-size="14" fill="#2a2f37" dominant-baseline="middle">Process</text>
+<rect x="352" y="3322.0" width="26" height="26" rx="5" fill="#f4b942" stroke="#c98f1e" stroke-width="1.5"/>
+<text x="386" y="3336.0" font-size="14" fill="#2a2f37" dominant-baseline="middle">Decision</text>
+<rect x="490" y="3322.0" width="26" height="26" rx="5" fill="#e8604c" stroke="#b8412f" stroke-width="1.5"/>
+<text x="524" y="3336.0" font-size="14" fill="#2a2f37" dominant-baseline="middle">Retry / Risk</text>
+<rect x="660" y="3322.0" width="26" height="26" rx="5" fill="#7c5cf0" stroke="#5637b8" stroke-width="1.5"/>
+<text x="694" y="3336.0" font-size="14" fill="#2a2f37" dominant-baseline="middle">Segment</text>
+<rect x="790" y="3322.0" width="26" height="26" rx="5" fill="#2ea3b8" stroke="#1d7688" stroke-width="1.5"/>
+<text x="824" y="3336.0" font-size="14" fill="#2a2f37" dominant-baseline="middle">Treatment</text>
+<rect x="936" y="3322.0" width="26" height="26" rx="5" fill="#37b06b" stroke="#237a49" stroke-width="1.5"/>
+<text x="970" y="3336.0" font-size="14" fill="#2a2f37" dominant-baseline="middle">Success</text>
+</svg>

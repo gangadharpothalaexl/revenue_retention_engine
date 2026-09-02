@@ -1,0 +1,9 @@
+playbook_id,playbook_name,trigger_event,steps
+PB1,First-service conversion,first_service_due,delivered > preference capture > first appointment offer > reminder > completed first service > next-maintenance schedule
+PB2,Missed-maintenance recovery,service_overdue,expected service date > grace period > ownership verify > barrier diagnosis > scheduling/estimate support > repair order
+PB3,Appointment-delay retention,appointment_delayed,long lead time > proactive explanation > alternate date/location/mobile > status updates > satisfaction follow-up
+PB4,Declined-work recovery,service_declined,recommendation declined > evidence & explanation > urgency wait > preferred-channel follow-up > appointment or suppression
+PB5,First-time-fix recovery,repair_reopened,repair reopened > immediate escalation > parts/technician plan > proactive updates > corrected repair > trust-restoration follow-up
+PB6,Warranty-transition retention,warranty_expiring,warranty ending > maintenance history review > transparent post-warranty plan > health check > continued dealer service
+PB7,EV service retention,vehicle_delivered,delivery education > charging/feature support > trained service routing > early issue recovery > next service > retention
+PB8,Dormant-customer win-back,service_overdue,service lapse > ownership verify > likely root cause > low-pressure value/convenience treatment > booking > re-engaged

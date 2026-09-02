@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pandoc -t markdown \"Revenue_Recovery_Engine_7_Step_Flow_Dealer_Example_v2.docx\")",
+      "Bash(pandoc --version)"
+    ]
+  }
+}

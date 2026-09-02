@@ -1,0 +1,13 @@
+advisor_id,dealer_id,advisor_name,team,tenure_years,ftf_rate
+ADV01,D001,M. Torres,Team A,11,0.82
+ADV02,D001,S. Allen,Team B,8,0.87
+ADV03,D001,K. Young,Team C,15,0.93
+ADV04,D001,D. Lee,Team D,3,0.86
+ADV05,D001,J. Perez,Team E,16,0.8
+ADV06,D001,A. Osei,Team A,5,0.83
+ADV07,D001,R. Kelly,Team B,2,0.86
+ADV08,D001,N. Reed,Team C,9,0.84
+ADV09,D001,T. Nakamura,Team D,5,0.85
+ADV10,D001,L. Flores,Team E,11,0.85
+ADV11,D001,B. Ahmed,Team A,13,0.82
+ADV12,D001,C. Walsh,Team B,10,0.85

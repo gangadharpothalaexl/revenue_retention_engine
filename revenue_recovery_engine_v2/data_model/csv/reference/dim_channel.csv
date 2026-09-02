@@ -1,0 +1,8 @@
+channel_id,channel_name
+CH_SMS,SMS
+CH_EMAIL,Email
+CH_PHONE,Phone
+CH_WHATSAPP,WhatsApp
+CH_INPERSON,In-person
+CH_VIDEO,Video
+CH_PUSH,App push

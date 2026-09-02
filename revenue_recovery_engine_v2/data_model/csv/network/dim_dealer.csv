@@ -1,0 +1,41 @@
+dealer_id,dealer_name,oem_id,region_id,state,city,dma,size_tier,customer_count,service_bays,advisor_count,mobile_service,ev_certified,open_year,is_flagship
+D001,ABC Chevrolet,OEM01,RGN_MW,IL,Springfield,Springfield-Decatur IL,Large,18000,28,12,true,true,2004,true
+D002,Harbor Chevrolet,OEM01,RGN_SE,NC,Durham,Durham NC,Large,27069,30,18,false,true,2008,false
+D003,Lakeside Chevrolet,OEM01,RGN_SE,TN,Knoxville,Knoxville TN,Small,11709,13,8,false,true,2008,false
+D004,Evergreen Chevrolet,OEM01,RGN_W,CA,Riverside,Riverside CA,Small,10975,12,7,false,false,2012,false
+D005,Harbor Chevrolet of Knoxville,OEM01,RGN_SE,TN,Knoxville,Knoxville TN,Large,24488,27,16,true,true,2005,false
+D006,Summit Chevrolet,OEM01,RGN_NE,PA,Allentown,Allentown PA,Large,27369,30,18,true,true,2001,false
+D007,Cascade Chevrolet,OEM01,RGN_MW,IL,Springfield,Springfield IL,Medium,23499,26,16,true,true,2004,false
+D008,Evergreen Chevrolet of Knoxville,OEM01,RGN_SE,TN,Knoxville,Knoxville TN,Medium,22309,25,15,true,false,1999,false
+D009,Liberty Chevrolet,OEM01,RGN_MW,IL,Springfield,Springfield IL,Medium,15004,17,10,true,false,2011,false
+D010,Sunbelt Chevrolet,OEM01,RGN_MW,IN,Fort Wayne,Fort Wayne IN,Medium,17402,19,12,false,false,2015,false
+D011,Harbor Chevrolet of Allentown,OEM01,RGN_NE,PA,Allentown,Allentown PA,Large,28802,32,19,false,true,2003,false
+D012,Cascade Chevrolet of Albany,OEM01,RGN_NE,NY,Albany,Albany NY,Medium,19430,22,13,false,false,2005,false
+D013,Coastal Chevrolet,OEM01,RGN_SE,SC,Greenville,Greenville SC,Large,31153,35,21,false,false,2015,false
+D014,Capital Chevrolet,OEM01,RGN_MW,WI,Madison,Madison WI,Small,11651,13,8,true,true,2015,false
+D015,Sunbelt Chevrolet of Las Cruces,OEM01,RGN_SW,NM,Las Cruces,Las Cruces NM,Small,8857,10,6,true,false,2018,false
+D016,Prairie Chevrolet,OEM01,RGN_SE,TN,Knoxville,Knoxville TN,Large,25175,28,17,false,false,2005,false
+D017,Heartland Chevrolet,OEM01,RGN_SE,FL,Orlando,Orlando FL,Small,9351,10,6,true,true,2009,false
+D018,Heartland Chevrolet of Arlington,OEM01,RGN_SW,TX,Arlington,Arlington TX,Large,26621,30,18,true,true,1998,false
+D019,Frontier Chevrolet,OEM01,RGN_SE,GA,Athens,Athens GA,Large,24658,27,16,true,false,2009,false
+D020,Liberty Chevrolet of Rochester,OEM01,RGN_MW,MN,Rochester,Rochester MN,Large,30065,33,20,true,true,2015,false
+D021,Cascade Chevrolet of Lansing,OEM01,RGN_MW,MI,Lansing,Lansing MI,Large,25774,29,17,false,true,2008,false
+D022,Prairie Chevrolet of Albany,OEM01,RGN_NE,NY,Albany,Albany NY,Medium,19986,22,13,false,true,2005,false
+D023,Cascade Chevrolet of Richmond,OEM01,RGN_SE,VA,Richmond,Richmond VA,Large,24031,27,16,false,false,2017,false
+D024,Sunbelt Chevrolet of Edison,OEM01,RGN_NE,NJ,Edison,Edison NJ,Large,29797,33,20,true,false,2007,false
+D025,Gateway Chevrolet,OEM01,RGN_W,CO,Aurora,Aurora CO,Small,9616,11,6,true,false,2008,false
+D026,Pioneer Chevrolet,OEM01,RGN_MW,WI,Madison,Madison WI,Medium,23517,26,16,true,true,2020,false
+D027,Harbor Chevrolet of Edison,OEM01,RGN_NE,NJ,Edison,Edison NJ,Medium,20712,23,14,true,true,2007,false
+D028,Highland Chevrolet,OEM01,RGN_SW,AZ,Mesa,Mesa AZ,Large,26312,29,18,false,true,2001,false
+D029,Valley Chevrolet,OEM01,RGN_SE,FL,Orlando,Orlando FL,Large,31183,35,21,true,true,2017,false
+D030,Cascade Chevrolet of Reno,OEM01,RGN_W,NV,Reno,Reno NV,Large,27798,31,19,false,true,2000,false
+D031,Coastal Chevrolet of Richmond,OEM01,RGN_SE,VA,Richmond,Richmond VA,Large,26289,29,18,true,true,2002,false
+D032,Harbor Chevrolet of Springfield,OEM01,RGN_MW,IL,Springfield,Springfield IL,Large,27820,31,19,false,true,2000,false
+D033,Sunbelt Chevrolet of Springfield,OEM01,RGN_MW,IL,Springfield,Springfield IL,Large,25554,28,17,true,false,2020,false
+D034,Metro Chevrolet,OEM01,RGN_SE,TN,Knoxville,Knoxville TN,Small,14759,16,10,false,false,2018,false
+D035,Metro Chevrolet of Worcester,OEM01,RGN_NE,MA,Worcester,Worcester MA,Medium,21189,24,14,false,true,1999,false
+D036,Highland Chevrolet of Reno,OEM01,RGN_W,NV,Reno,Reno NV,Small,13251,15,9,false,false,2018,false
+D037,Frontier Chevrolet of Tulsa,OEM01,RGN_SW,OK,Tulsa,Tulsa OK,Small,8694,10,6,true,true,2018,false
+D038,Heartland Chevrolet of Allentown,OEM01,RGN_NE,PA,Allentown,Allentown PA,Small,11151,12,7,false,true,2004,false
+D039,Capital Chevrolet of Edison,OEM01,RGN_NE,NJ,Edison,Edison NJ,Small,9294,10,6,true,false,2015,false
+D040,Summit Chevrolet of Albany,OEM01,RGN_NE,NY,Albany,Albany NY,Large,29292,33,20,false,true,2012,false

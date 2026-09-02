@@ -1,0 +1,9 @@
+root_cause_id,category,description
+RC_PRICE,Price perception,Belief that dealer pricing is higher or unfair; lack of transparency rather than true higher cost.
+RC_SCHED,Scheduling / access,"Appointment lead time, capacity shortfall, or booking friction."
+RC_COMM,Communication,"Update channel not matched to preference, or poor communication quality."
+RC_CONV,Convenience,"Walk-in access, location, completion time, or mobile-service convenience gap."
+RC_QUAL,Technical quality,Repair-quality or fixed-right-first-time gap.
+RC_PARTS,Parts availability,Backordered or unavailable parts delaying the repair.
+RC_EV,EV capability,"EV technician trust, charging support, or capability perception."
+RC_EDU,Education / onboarding,"Delivery education, feature/ownership-cost onboarding, or sales-to-service handoff gap."

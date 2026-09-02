@@ -1,0 +1,10 @@
+treatment_id,action_type,default_channel,description
+TR_REMIND,Remind,SMS,Automated reminder / scheduling nudge.
+TR_EXPLAIN,Explain,Email,"Explain plan value, pricing transparency, or urgency context."
+TR_SCHEDULE,Schedule,SMS,Offer alternate date / location / mobile-service slot.
+TR_UPDATE,Update,SMS,"Proactive status update (parts, wait time, progress)."
+TR_RECOVER,Recover,Phone,Service-recovery / goodwill / win-back outreach.
+TR_EVIDENCE,Provide evidence,Video,Photo / video inspection evidence for declined or recommended work.
+TR_CONVENIENCE,Offer convenience,Email,"Convenience or category-specific offer (tires, mobile service)."
+TR_ESCALATE,Escalate,Phone,Escalate to senior technician / service advisor; no re-charge.
+TR_SUPPRESS,Suppress,None,"Suppress outreach (open complaint, opt-out, recent contact, sold vehicle)."

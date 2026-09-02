@@ -1,0 +1,13 @@
+event_type_id,event_name,description
+EV_DELIVERED,vehicle_delivered,Vehicle delivered to owner.
+EV_FIRST_DUE,first_service_due,First expected service becomes due.
+EV_BOOKED,service_booked,Service appointment booked.
+EV_OVERDUE,service_overdue,Expected service date passed without a visit.
+EV_DECLINED,service_declined,Customer declined recommended work.
+EV_APPT_DELAY,appointment_delayed,Requested appointment delayed beyond target lead time.
+EV_PARTS_DELAY,parts_delayed,Repair delayed by backordered / unavailable parts.
+EV_REOPENED,repair_reopened,Same complaint reopened within 30 days (not fixed first time).
+EV_RO_DONE,repair_order_completed,Repair order completed.
+EV_COMPLAINT,complaint_created,Complaint created.
+EV_COMPLAINT_RES,complaint_resolved,Complaint resolved.
+EV_OWNERSHIP,ownership_changed,Vehicle ownership changed / sold / transferred.

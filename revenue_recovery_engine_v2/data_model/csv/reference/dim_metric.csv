@@ -1,0 +1,10 @@
+metric_id,metric_name,definition,unit
+M01,First-service conversion,Delivered vehicles completing first dealer service within the expected interval.,ratio
+M02,Next-service retention,Customers returning to dealer service for the next expected maintenance event.,ratio
+M03,Dormancy rate,Owners passing the approved service-lapse threshold without a dealer repair order.,ratio
+M04,Declined-work recovery,Declined recommendations later completed at the dealership.,ratio
+M05,Reopened-repair recovery,Customers retained after a repair was not fixed the first time.,ratio
+M06,Provider migration,"Verified movement to quick lube, tire chain, independent or another dealership.",ratio
+M07,Win-back,Dormant or defected customers completing a dealership repair order after treatment.,ratio
+M08,Incremental retention,Difference in service retention between treated and control groups.,ratio
+M09,Customer protection,"Opt-outs, complaints, excessive contact and outreach during unresolved cases.",rate

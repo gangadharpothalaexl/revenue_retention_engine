@@ -1,0 +1,9 @@
+campaign_id,dealer_id,campaign_name,playbook_id,primary_segment_id,treatment_id,start_date,status,target_count,offer,offer_cost_usd,expected_recovery_usd
+CAMP001,D001,First-service conversion — Q3,PB1,SEG01,TR_REMIND,2026-06-15,Active,3108,Automated booking reminder with two time,317416,1983852
+CAMP002,D001,Missed-maintenance recovery — Q3,PB2,SEG09,TR_EXPLAIN,2026-07-16,Active,3163,"Send itemized, pre-approved estimate bef",490723,3067019
+CAMP003,D001,Appointment-delay retention — Q3,PB3,SEG07,TR_SCHEDULE,2026-07-02,Active,3046,"Offer alternate date, location, or mobil",381628,2385176
+CAMP004,D001,Declined-work recovery — Q3,PB4,SEG11,TR_EVIDENCE,2026-06-27,Active,1586,Follow up with photo/video evidence and ,195927,1224545
+CAMP005,D001,First-time-fix recovery — Q3,PB5,SEG13,TR_ESCALATE,2026-07-10,Active,845,Immediate escalation to senior technicia,156227,976421
+CAMP006,D001,Warranty-transition retention — Q3,PB6,SEG14,TR_EXPLAIN,2026-06-06,Completed,1266,Present transparent post-warranty mainte,155834,973961
+CAMP007,D001,EV service retention — Q3,PB7,SEG06,TR_EXPLAIN,2026-07-03,Completed,965,Send EV onboarding kit; offer 30-day che,127652,797828
+CAMP008,D001,Dormant-customer win-back — Q3,PB8,SEG16,TR_RECOVER,2026-06-01,Active,4021,Low-pressure value/convenience win-back ,788828,4930178

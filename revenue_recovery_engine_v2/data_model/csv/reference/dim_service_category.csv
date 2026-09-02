@@ -1,0 +1,13 @@
+service_category_id,service_category_name,avg_parts_usd,avg_labor_usd
+SC01,Oil change / routine maintenance,78,165
+SC02,Tires,620,340
+SC03,Brakes,210,480
+SC04,Diagnostics,140,190
+SC05,Battery / electrical,180,420
+SC06,HVAC / climate,160,520
+SC07,Transmission,380,1450
+SC08,Engine,420,1650
+SC09,Recall,0,0
+SC10,EV service (battery / charging),220,640
+SC11,Multipoint inspection,0,60
+SC12,Suspension / steering,240,560

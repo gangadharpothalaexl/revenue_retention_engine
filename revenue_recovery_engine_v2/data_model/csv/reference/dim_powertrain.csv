@@ -1,0 +1,5 @@
+powertrain_id,powertrain_name
+PT_ICE,ICE (gasoline)
+PT_HYB,Hybrid
+PT_PHEV,Plug-in hybrid
+PT_BEV,Battery EV

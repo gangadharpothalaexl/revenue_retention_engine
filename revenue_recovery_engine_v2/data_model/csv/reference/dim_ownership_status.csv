@@ -1,0 +1,7 @@
+ownership_status_id,ownership_status_name
+OS_ACTIVE,Active owner
+OS_LEASE,Active lease
+OS_LEASE_END,Lease ended
+OS_SOLD,Sold / traded
+OS_TRANSFER,Ownership transferred
+OS_UNKNOWN,Unknown / unverified

@@ -1,0 +1,419 @@
+# =====================================================================
+# REVENUE RECOVERY ENGINE — FLOWCHART CONFIG
+# =====================================================================
+# This file describes the WHOLE diagram: every box, every arrow, every
+# color. You do NOT need to know Python to edit this. Just edit the
+# text below and re-run:   python3 generate_flowchart.py
+#
+# ---------------------------------------------------------------------
+# HOW POSITIONING WORKS (read this once)
+# ---------------------------------------------------------------------
+# Every node (box/diamond/oval) has a "row" and a "col".
+#   - row: controls VERTICAL order only. Nodes with a smaller row number
+#     are drawn higher up. You do NOT need consecutive numbers — gaps
+#     are fine (row 5, then row 8 is OK). Nodes that share the same row
+#     number are drawn side-by-side on the same horizontal line.
+#   - col: controls HORIZONTAL position. 0 = center of the page.
+#     Negative = left of center, positive = right of center.
+#     -1 is one "slot" left of center, 1 is one slot right, etc.
+#     Decimals are fine (e.g. -1.2, 0.5) for fine adjustments.
+#
+# The picture basically draws itself once every node has a row/col —
+# you never need to compute pixel coordinates.
+# ---------------------------------------------------------------------
+
+title: "Revenue Recovery Engine — End-to-End Closed-Loop Flow"
+
+# ---------------------------------------------------------------------
+# COLOR PALETTE — one color per "category". Every node picks one of
+# these categories, which controls its fill/border/text color and also
+# shows up in the legend at the bottom of the diagram automatically.
+# Feel free to rename or recolor these (use any hex color code).
+# ---------------------------------------------------------------------
+colors:
+  start:     { name: "Start / End", fill: "#2f9e6e", stroke: "#1d6b49", text: "#ffffff" }
+  process:   { name: "Process",     fill: "#4c7ff0", stroke: "#2f5ec4", text: "#ffffff" }
+  decision:  { name: "Decision",    fill: "#f4b942", stroke: "#c98f1e", text: "#3a2b06" }
+  segment:   { name: "Segment",     fill: "#7c5cf0", stroke: "#5637b8", text: "#ffffff" }
+  treatment: { name: "Treatment",   fill: "#2ea3b8", stroke: "#1d7688", text: "#ffffff" }
+  retry:     { name: "Retry / Risk",fill: "#e8604c", stroke: "#b8412f", text: "#ffffff" }
+  success:   { name: "Success",     fill: "#37b06b", stroke: "#237a49", text: "#ffffff" }
+
+# ---------------------------------------------------------------------
+# NODES — every box / diamond / oval on the page.
+#   id:       a short unique name you'll reuse in "connections" below
+#   label:    the text inside the shape. Use \n for a manual line break.
+#   shape:    "oval" (start/end), "diamond" (yes/no decision), or "box"
+#   category: which color from the palette above to use
+#   row/col:  position (see explanation at the top of this file)
+#   width:    (optional) override the default box width in pixels
+# ---------------------------------------------------------------------
+nodes:
+
+  - id: start
+    label: "START"
+    shape: oval
+    category: start
+    row: 0
+    col: 0
+
+  - id: dealer_db
+    label: "Customer enters Dealer Database"
+    shape: box
+    category: process
+    row: 1
+    col: 0
+
+  - id: customer_360
+    label: "Build Customer 360 Profile\n(DMS + CRM + Repair Orders + Warranty + Campaign + Complaint + CSI/NPS)"
+    shape: box
+    category: process
+    row: 2
+    col: 0
+    width: 480
+
+  - id: validate_info
+    label: "Validate Customer Information\n(Owner, VIN, Contactability, Consent, Service History, Warranty Status)"
+    shape: box
+    category: process
+    row: 3
+    col: 0
+    width: 440
+
+  - id: valid_data
+    label: "Valid Data?"
+    shape: diamond
+    category: decision
+    row: 4
+    col: 0
+
+  - id: correct_data
+    label: "Correct / Clean / Reclassify Data\n(Duplicate Profile, Ownership Change,\nMissing Contact, Invalid VIN, Missing Service History)"
+    shape: box
+    category: retry
+    row: 4
+    col: -1.8
+    width: 380
+    wrap: 36
+    fontsize: 13
+
+  - id: reprocess_360
+    label: "Reprocess Customer 360"
+    shape: box
+    category: retry
+    row: 5
+    col: -1.8
+    width: 280
+
+  - id: assign_segment
+    label: "Assign Segment:\nWarranty / Free Service   •   First Paid Service Due\nHealthy Regular Service   •   Medium-Risk Monitoring\nLapsed / Dormant   •   Quality Issue / Complaint Risk\nOwnership / Data Validation"
+    shape: box
+    category: segment
+    row: 6
+    col: 0
+    width: 760
+    bold_first_line: true
+
+  - id: ai_risk
+    label: "Predictive Scoring Models or Propensity Models \n(Churn Score + Revenue at Risk + Recoverable Revenue)"
+    shape: box
+    category: process
+    row: 7
+    col: 0
+    width: 520
+
+  - id: root_cause
+    label: "Root Cause / Driver Analysis\n(Why is the customer at risk? Why is revenue leaking?\nCustomer behavior or dealer process?)"
+    shape: box
+    category: process
+    row: 8
+    col: 0
+    width: 520
+
+  - id: select_journey
+    label: "Select Best Treatment Journey"
+    shape: box
+    category: process
+    row: 9
+    col: 0
+    width: 420
+
+  # --- five parallel treatment branches (row 10 = branch name, row 11 = the actual action) ---
+  - id: br_first_paid_top
+    label: "First Paid Service"
+    shape: box
+    category: treatment
+    row: 10
+    col: -2
+    width: 330
+    fontsize: 14
+    wrap: 26
+
+  - id: br_quality_top
+    label: "Quality Issue Recovery"
+    shape: box
+    category: treatment
+    row: 10
+    col: -1
+    width: 330
+    fontsize: 14
+    wrap: 26
+
+  - id: br_healthy_top
+    label: "Healthy / Medium Risk"
+    shape: box
+    category: treatment
+    row: 10
+    col: 0
+    width: 330
+    fontsize: 14
+    wrap: 26
+
+  - id: br_lapsed_top
+    label: "Lapsed / Dormant"
+    shape: box
+    category: treatment
+    row: 10
+    col: 1
+    width: 330
+    fontsize: 14
+    wrap: 26
+
+  - id: br_ownership_top
+    label: "Ownership / Data Validation"
+    shape: box
+    category: treatment
+    row: 10
+    col: 2
+    width: 330
+    fontsize: 14
+    wrap: 26
+
+  - id: br_first_paid_bottom
+    label: "Package Campaign 3Y / 5Y"
+    shape: box
+    category: treatment
+    row: 11
+    col: -2
+    width: 330
+    fontsize: 14
+    wrap: 26
+
+  - id: br_quality_bottom
+    label: "Goodwill + Service Manager\nCallback"
+    shape: box
+    category: treatment
+    row: 11
+    col: -1
+    width: 330
+    fontsize: 14
+    wrap: 26
+
+  - id: br_healthy_bottom
+    label: "Loyalty / Preventive\nEngagement"
+    shape: box
+    category: treatment
+    row: 11
+    col: 0
+    width: 330
+    fontsize: 14
+    wrap: 26
+
+  - id: br_lapsed_bottom
+    label: "Win-back Campaign Offer"
+    shape: box
+    category: treatment
+    row: 11
+    col: 1
+    width: 330
+    fontsize: 14
+    wrap: 26
+
+  - id: br_ownership_bottom
+    label: "Data Cleanup + Validation +\nCampaign Suppression"
+    shape: box
+    category: treatment
+    row: 11
+    col: 2
+    width: 330
+    fontsize: 14
+    wrap: 26
+
+  - id: manager_approval
+    label: "Manager Approval Needed?"
+    shape: diamond
+    category: decision
+    row: 12
+    col: 0
+    width: 340
+
+  - id: approval_workflow
+    label: "Approval Workflow\n(Approve / Hold / Reject / Escalate)"
+    shape: box
+    category: process
+    row: 13
+    col: -1.2
+    width: 320
+
+  - id: auto_execute
+    label: "Auto Execute\n(Low-cost reminder, normal engagement, service reminder)"
+    shape: box
+    category: process
+    row: 13
+    col: 1.2
+    width: 320
+
+  - id: select_campaign_channel
+    label: "Campaign Channel Selection\n(using past campaigne data get the best reachable channel of customer)"
+    shape: box
+    category: process
+    row: 14
+    col: -1.5
+    width: 600
+    
+  - id: execute_outreach
+    label: "Execute Outreach / Action\n(SMS / Email / Call / WhatsApp / Advisor Task / DMS Booking / CRM Case)"
+    shape: box
+    category: process
+    row: 14
+    col: 1
+    width: 600
+
+  - id: books_service
+    label: "Customer Books\nService?"
+    shape: diamond
+    category: decision
+    row: 15
+    col: 0
+    width: 320
+
+  - id: revenue_recovered
+    label: "Revenue Recovered\nService Completed\nCustomer Retained"
+    shape: box
+    category: success
+    row: 16
+    col: -1.2
+    width: 340
+
+  - id: retry_strategy
+    label: "Retry Strategy\n(Change Offer / Channel / Timing /\nAdvisor Follow-up / Manager Call)"
+    shape: box
+    category: retry
+    row: 16
+    col: 1.2
+    width: 360
+
+  - id: dealer_corrective_action
+    label: "Dealer Corrective Action\n(Inspection Checklist, Repair Validation,\nAdvisor Training, Repeat Repair Escalation,\nDelivery Communication Fix)"
+    shape: box
+    category: treatment
+    row: 17
+    col: -1.2
+    width: 380
+
+  - id: continue_monitoring
+    label: "Continue Customer-Level\nMonitoring"
+    shape: box
+    category: process
+    row: 17
+    col: 0
+    width: 340
+
+  - id: measure_outcomes
+    label: "Measure Outcomes\n(ROI, Revenue Recovery, Retention Lift, CSI/NPS Improvement,\nChurn Reduction, Repeat Repair Reduction, Complaint Resolution)"
+    shape: box
+    category: process
+    row: 18
+    col: 0
+    width: 620
+
+  - id: ai_learns
+    label: "AI Learns and Updates Model\n(Segmentation Rules, Risk Thresholds, NBA Logic,\nOffer Strategy, Channel Timing, Dealer Root Cause Rules)"
+    shape: box
+    category: segment
+    row: 19
+    col: 0
+    width: 620
+
+  - id: end
+    label: "END / CONTINUOUS LEARNING LOOP"
+    shape: oval
+    category: start
+    row: 20
+    col: 0
+    width: 420
+
+# ---------------------------------------------------------------------
+# CONNECTIONS — every arrow. "from" and "to" refer to node ids above.
+#
+#   label:   (optional) small text tag on the arrow, e.g. "Yes" / "No"
+#   dashed:  (optional) true for a dashed line (used for loops/retries)
+#   color:   (optional) hex color for the line; defaults to a neutral
+#            gray. Loop-back / retry arrows in this diagram use the
+#            "retry" red (#b8412f) or "segment" purple (#5637b8).
+#   route:   (optional) "auto" (default) draws the shortest natural
+#            curve. Use "margin_left" or "margin_right" to route a long
+#            loop-back arrow around the outside edge of the page
+#            instead of straight through the middle of the diagram.
+#   lane:    (optional, only with a margin route) 1, 2, 3... — use a
+#            different lane number if two margin loops would otherwise
+#            be drawn on top of each other.
+# ---------------------------------------------------------------------
+connections:
+
+  - { from: start,               to: dealer_db }
+  - { from: dealer_db,           to: customer_360 }
+  - { from: customer_360,        to: validate_info }
+  - { from: validate_info,       to: valid_data }
+
+  - { from: valid_data,          to: correct_data,     label: "No",  color: "#b8412f" }
+  - { from: correct_data,        to: reprocess_360,    color: "#b8412f" }
+  - { from: reprocess_360,       to: customer_360,     color: "#b8412f", dashed: true,
+      route: margin_left, lane: 1, label: "reprocess loop" }
+
+  - { from: valid_data,          to: assign_segment,   label: "Yes" }
+  - { from: assign_segment,      to: ai_risk }
+  - { from: ai_risk,             to: root_cause }
+  - { from: root_cause,          to: select_journey }
+
+  - { from: select_journey,      to: br_first_paid_top }
+  - { from: select_journey,      to: br_quality_top }
+  - { from: select_journey,      to: br_healthy_top }
+  - { from: select_journey,      to: br_lapsed_top }
+  - { from: select_journey,      to: br_ownership_top }
+
+  - { from: br_first_paid_top,   to: br_first_paid_bottom }
+  - { from: br_quality_top,      to: br_quality_bottom }
+  - { from: br_healthy_top,      to: br_healthy_bottom }
+  - { from: br_lapsed_top,       to: br_lapsed_bottom }
+  - { from: br_ownership_top,    to: br_ownership_bottom }
+
+  - { from: br_first_paid_bottom, to: manager_approval }
+  - { from: br_quality_bottom,    to: manager_approval }
+  - { from: br_healthy_bottom,    to: manager_approval }
+  - { from: br_lapsed_bottom,     to: manager_approval }
+  - { from: br_ownership_bottom,  to: manager_approval }
+
+  - { from: manager_approval,    to: approval_workflow, label: "Yes" }
+  - { from: manager_approval,    to: auto_execute,       label: "No" }
+  - { from: approval_workflow,   to: execute_outreach }
+  - { from: auto_execute,        to: execute_outreach }
+  - { from: select_campaign_channel, to: execute_outreach}
+  - { from: execute_outreach,    to: books_service }
+
+  - { from: books_service,       to: revenue_recovered, label: "Yes", color: "#237a49" }
+  - { from: books_service,       to: retry_strategy,    label: "No",  color: "#b8412f" }
+
+  - { from: revenue_recovered,   to: dealer_corrective_action, color: "#237a49" }
+  - { from: revenue_recovered,   to: continue_monitoring,      color: "#237a49" }
+  - { from: retry_strategy,      to: continue_monitoring,      color: "#b8412f", dashed: true }
+  - { from: retry_strategy,      to: ai_risk,               color: "#b8412f", dashed: true,
+      route: margin_right, lane: 1, label: "retry \u2192 root cause" }
+
+  - { from: dealer_corrective_action, to: measure_outcomes }
+  - { from: continue_monitoring,      to: measure_outcomes }
+
+  - { from: measure_outcomes,    to: ai_learns }
+  - { from: ai_learns,           to: ai_risk, color: "#5637b8", dashed: true,
+      route: margin_left, lane: 2, label: "continuous learning loop" }
+  - { from: ai_learns,           to: end }

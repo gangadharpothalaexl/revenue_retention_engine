@@ -1,0 +1,5 @@
+stage_id,stage_name,sort_order,description
+ST1,Early ownership,1,Newly delivered owners moving toward their first paid service and onboarding.
+ST2,Active but at risk,2,"Servicing customers showing an emerging risk signal (delay, price, communication, quality)."
+ST3,Defected or dormant,3,Customers who missed expected service or migrated to another provider.
+ST4,Service opportunity,4,Active customers with a specific untapped service or service-to-sales opportunity.

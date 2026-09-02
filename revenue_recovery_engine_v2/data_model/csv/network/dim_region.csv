@@ -1,0 +1,6 @@
+region_id,region_name,states
+RGN_NE,Northeast,NY;MA;PA;NJ;CT;ME;NH;RI;VT
+RGN_SE,Southeast,FL;GA;NC;SC;VA;TN;AL;MS;KY
+RGN_MW,Midwest,IL;OH;MI;IN;WI;MN;MO;IA;KS
+RGN_SW,Southwest,TX;AZ;NM;OK
+RGN_W,West,CA;WA;OR;CO;NV;UT;ID
